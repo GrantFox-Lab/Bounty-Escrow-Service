@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>Bounty-Escrow-Service</h1>
+  <h1>bounty-escrow-app</h1>
   <p><strong>Escrow service for securing and releasing bounty payouts.</strong></p>
 </div>
 
@@ -7,7 +7,7 @@
 
 ## 📖 Overview
 
-Bounty-Escrow-Service is a critical component of our decentralized ecosystem. This repository contains the source code, tests, and deployment configurations necessary to run the service. Built with modern, enterprise-grade architecture, it ensures high availability, secure execution, and seamless integration with the broader network.
+bounty-escrow-app is a critical component of our decentralized ecosystem. This repository contains the source code, tests, and deployment configurations necessary to run the service. Built with modern, enterprise-grade architecture, it ensures high availability, secure execution, and seamless integration with the broader network.
 
 ## ✨ Key Features
 
@@ -26,8 +26,8 @@ Bounty-Escrow-Service is a critical component of our decentralized ecosystem. Th
 
 \\\ash
 # Clone the repository
-git clone https://github.com/YourOrganization/Bounty-Escrow-Service.git
-cd Bounty-Escrow-Service
+git clone https://github.com/YourOrganization/bounty-escrow-app.git
+cd bounty-escrow-app
 
 # Install dependencies and build
 # (Refer to package.json or Cargo.toml for specific build commands)

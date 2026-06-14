@@ -1,5 +1,5 @@
 {
-  "name": "bounty-escrow-service",
+  "name": "bounty-escrow-app",
   "version": "1.0.0",
   "description": "Escrow service for securing and releasing bounty payouts.",
   "main": "index.js",
