@@ -1,11 +1,21 @@
 {
   "name": "bounty-escrow-app",
   "version": "1.0.0",
-  "description": "Escrow service for securing and releasing bounty payouts.",
-  "main": "index.js",
+  "description": "Backend service to interact with the sharif-escrow-contracts on Stellar",
+  "main": "dist/index.js",
   "scripts": {
-    "test": "echo "Error: no test specified" && exit 1"
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts"
   },
-  "author": "",
-  "license": "ISC"
+  "dependencies": {
+    "@stellar/stellar-sdk": "^11.2.0",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.1",
+    "typescript": "^5.0.0"
+  },
+  "license": "MIT"
 }
